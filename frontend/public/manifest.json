@@ -1,0 +1,9 @@
+{
+  "name": "Roshni — AI Navigation Agent",
+  "short_name": "Roshni",
+  "description": "Hands-free Urdu & English AI navigation agent for visually impaired users in Pakistan.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#facc15"
+}
