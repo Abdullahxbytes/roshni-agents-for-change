@@ -1,6 +1,6 @@
 # Roshni (روشنی) — Your Pocket AI Guide for Safe Walking
 
-> **Built for DevFest Pakistan 2026 Buildathon — Theme: *Agents of Change***  
+> **DevFest Pakistan 2026 Buildathon — *Agents of Change***  
 > **Live App:** https://frontend-wheat-eta-37.vercel.app  
 
 ---
