@@ -2,7 +2,6 @@
 
 > **Built for DevFest Pakistan 2026 Buildathon — Theme: *Agents of Change***  
 > **Live App:** https://frontend-wheat-eta-37.vercel.app  
-> **GitHub:** https://github.com/Abdullahxbytes/roshni-agents-for-change  
 
 ---
 
